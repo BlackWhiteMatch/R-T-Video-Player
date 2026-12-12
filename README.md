@@ -17,24 +17,30 @@
 
 ## 工程设计亮点（规划）
 * **组件化脚手架**：严格遵循“属性输入 + 信号输出”解耦原则，纯 UI 组件支持 `qml` 独立预览
+* **独立沉浸式播放窗**：支持主窗口与独立播放窗口联动、三层轨道进度条（已播 / 预缓冲 / 总轨）、窗口置顶与可折叠右侧抽屉
 * **响应式桌面布局**：定高限宽 + `GridView` 动态列数适配，兼容 1080p ~ 4K 窗口缩放
 * **个性化主题引擎**：基于 `Theme.qml` 语义化 Token 单例，支持浅色 / 深色 / 跟随系统与自定义主题色
 * **高性能列表筛选**：C++ `QAbstractListModel` + `QSortFilterProxyModel` 驱动多标签筛选与搜索
 * **统一日志体系**：基于 `qSetMessagePattern` + `qInstallMessageHandler` 统一接管 C++ 与 QML 日志输出
 
 ## 开发进度（Roadmap）
-- [x] **UI 设计**：完成基础组件库（TitleBar / SearchBar / NavItem / TagBar / VideoBox）与 Home 主页设计稿
-- [ ] **UI 设计**：完成播放页（PlayerPage）与设置 / 登录弹窗设计稿
+- [x] **UI 设计（主页）**：完成基础组件库（TitleBar / SearchBar / NavItem / TagBar / VideoBox）与 Home 主页设计稿
+- [ ] **UI 设计（播放窗 & 弹窗）**：独立播放窗（`PlayerPage`）已完成左侧影院播放区、三层进度条、底部播控栏与右侧抽屉顶栏，待补全抽屉详情/推荐与设置/登录弹窗
 - [ ] **客户端脚手架**：搭建 Qt 6 + CMake + QML 模块化工程与日志系统
 - [ ] **主页落地**：实现主页响应式布局、多标签筛选与本地 Mock 数据驱动
-- [ ] **播放器核心**：实现视频播放页、悬浮播控条与流媒体播放测试
+- [ ] **播放器核心**：实现独立播放窗口、悬浮播控条与流媒体播放测试
 - [ ] **用户与后端**：接入登录鉴权、个性化主题持久化与真实后端微服务接口
+
+## 项目文档
+* 架构与技术选型决策：[docs/decisions.md](docs/decisions.md)
+* UI 设计稿归档：[docs/design/](docs/design/)
 
 ## 目录结构（持续演进）
 ```text
 R-T-Video-Player/
 ├── README.md
 ├── docs/
+│   ├── decisions.md      # 架构设计与技术选型记录（ADR）
 │   └── design/           # Figma 导出的 UI 设计稿
 └── assets/
     ├── icons/            # SVG 矢量图标（Lucide）
