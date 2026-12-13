@@ -9,6 +9,11 @@
 ### 主页（Home）
 ![Home Page Design](docs/design/Home.png)
 
+### 独立播放窗（PlayerWindow — 浅色 / 深色双主题）
+| 浅色抽屉模式（Light） | 深色影院模式（Dark） |
+| :---: | :---: |
+| ![PlayerPage Light](docs/design/PlayerPage-Light.png) | ![PlayerPage Dark](docs/design/PlayerPage-Dark.png) |
+
 ## 技术栈
 * **客户端**：C++17 / Qt 6 / QML (Qt Quick) / CMake
 * **媒体播放**：Qt Multimedia (FFmpeg) / libmpv（规划中）
@@ -25,7 +30,8 @@
 
 ## 开发进度（Roadmap）
 - [x] **UI 设计（主页）**：完成基础组件库（TitleBar / SearchBar / NavItem / TagBar / VideoBox）与 Home 主页设计稿
-- [ ] **UI 设计（播放窗 & 弹窗）**：独立播放窗（`PlayerPage`）已完成左侧影院播放区、三层进度条、底部播控栏与右侧抽屉顶栏，待补全抽屉详情/推荐与设置/登录弹窗
+- [x] **UI 设计（独立播放窗）**：完成 `PlayerPage` 浅色 / 深色双主题设计稿（纯黑影院播放区、三层进度条、底部播控与右侧详情/推荐抽屉）
+- [ ] **UI 设计（弹窗）**：设置弹窗（浅色/深色/自定义主题色）与登录弹窗（按需迭代）
 - [ ] **客户端脚手架**：搭建 Qt 6 + CMake + QML 模块化工程与日志系统
 - [ ] **主页落地**：实现主页响应式布局、多标签筛选与本地 Mock 数据驱动
 - [ ] **播放器核心**：实现独立播放窗口、悬浮播控条与流媒体播放测试
